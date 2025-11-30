@@ -128,7 +128,7 @@ namespace PowerAudioPlayer.Controllers.PlayerCore
         {
             BassNet.Registration("adrenl1234@163.com", "2X39331812622");
             Bass.BASS_Init(Settings.Default.OutputDevice, 44100, 0, IntPtr.Zero);
-             loadedPlugins = Bass.BASS_PluginLoadDirectory(AppDomain.CurrentDomain.SetupInformation.ApplicationBase + "Plugins");
+            loadedPlugins = Bass.BASS_PluginLoadDirectory(AppDomain.CurrentDomain.SetupInformation.ApplicationBase + "Plugins");
             Bass.BASS_SetConfig(BASSConfig.BASS_CONFIG_NET_PLAYLIST, 2);
         }
 

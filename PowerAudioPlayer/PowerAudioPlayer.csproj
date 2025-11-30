@@ -10,7 +10,7 @@
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
         <ForceDesignerDPIUnaware>true</ForceDesignerDPIUnaware>
         <ImplicitUsings>enable</ImplicitUsings>
-        <Company>AdrenLoso</Company>
+        <Company>Adrenlosh</Company>
         <_SuppressWinFormsTrimError>true</_SuppressWinFormsTrimError>
         <_SuppressWpfTrimError>true</_SuppressWpfTrimError>
         <UseWPF>True</UseWPF>
@@ -27,12 +27,12 @@
 
     <ItemGroup>
         <PackageReference Include="MemoryPack" Version="1.21.4" />
-        <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
         <PackageReference Include="ObjectListView.Repack.Core3" Version="2.9.3" />
-        <PackageReference Include="radio42.Bass.Net.core" Version="2.4.17.2" />
-        <PackageReference Include="SkiaSharp" Version="3.119.0" />
-        <PackageReference Include="SkiaSharp.Views.WindowsForms" Version="3.119.0" />
-        <PackageReference Include="WindowsAPICodePack" Version="8.0.6" />
+        <PackageReference Include="radio42.Bass.Net.core" Version="2.4.17.6" />
+        <PackageReference Include="SkiaSharp" Version="3.119.1" />
+        <PackageReference Include="SkiaSharp.Views.WindowsForms" Version="3.119.1" />
+        <PackageReference Include="WindowsAPICodePack" Version="8.0.9" />
     </ItemGroup>
 
     <ItemGroup>

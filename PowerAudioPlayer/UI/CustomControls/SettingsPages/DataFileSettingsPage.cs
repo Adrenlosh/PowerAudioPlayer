@@ -20,7 +20,7 @@ namespace PowerAudioPlayer.UI.CustomControls.SettingsPages
             {
                 lblMsg.Text = Player.GetString("MsgDataFile1", MiscUtils.GetCurrentUserFullName(), Player.GetExactDataFilePath());
             }
-            pbUserAvatar.Load(MiscUtils.GetCurrentUserAvatarPath());
+            //pbUserAvatar.Load(MiscUtils.GetCurrentUserAvatarPath());
             MiscUtils.AddShieldToButton(btnSetSavePath);
         }
 
