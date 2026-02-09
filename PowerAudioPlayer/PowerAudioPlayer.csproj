@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <OutputType>WinExe</OutputType>
-        <TargetFramework>net9.0-windows</TargetFramework>
+        <TargetFramework>net10.0-windows</TargetFramework>
         <Nullable>enable</Nullable>
         <UseWindowsForms>true</UseWindowsForms>
         <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
@@ -29,10 +29,10 @@
         <PackageReference Include="MemoryPack" Version="1.21.4" />
         <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
         <PackageReference Include="ObjectListView.Repack.Core3" Version="2.9.3" />
-        <PackageReference Include="radio42.Bass.Net.core" Version="2.4.17.6" />
-        <PackageReference Include="SkiaSharp" Version="3.119.1" />
-        <PackageReference Include="SkiaSharp.Views.WindowsForms" Version="3.119.1" />
-        <PackageReference Include="WindowsAPICodePack" Version="8.0.9" />
+        <PackageReference Include="radio42.Bass.Net.core" Version="2.4.18" />
+        <PackageReference Include="SkiaSharp" Version="3.119.2" />
+        <PackageReference Include="SkiaSharp.Views.WindowsForms" Version="3.119.2" />
+        <PackageReference Include="WindowsAPICodePack" Version="8.0.14" />
     </ItemGroup>
 
     <ItemGroup>

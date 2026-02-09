@@ -106,7 +106,7 @@ namespace PowerAudioPlayer
             // 
             // tmrPlayer
             // 
-            tmrPlayer.Interval = 200;
+            tmrPlayer.Interval = 1;
             tmrPlayer.Tick += tmrPlayer_Tick;
             // 
             // tmrLyrics

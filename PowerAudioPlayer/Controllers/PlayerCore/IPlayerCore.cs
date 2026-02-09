@@ -1,5 +1,4 @@
-﻿using PowerAudioPlayer.Controllers.Helper;
-using PowerAudioPlayer.Model;
+﻿using PowerAudioPlayer.Model;
 
 namespace PowerAudioPlayer.Controllers.PlayerCore
 {

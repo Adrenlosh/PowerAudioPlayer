@@ -16,6 +16,7 @@ using SaveFileDialog = System.Windows.Forms.SaveFileDialog;
 using MiscUtils = PowerAudioPlayer.Controllers.Utils.MiscUtils;
 using Newtonsoft.Json;
 using PowerAudioPlayer.Controllers.Utils;
+using Un4seen.Bass;
 
 namespace PowerAudioPlayer
 {
