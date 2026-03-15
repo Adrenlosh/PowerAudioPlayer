@@ -51,7 +51,7 @@ namespace PowerAudioPlayer.Controllers
         public MediaLibraryDirectory() { }
     }
 
-    internal class Player
+    public static class Player
     {
         public const int WM_USER = 0x400;
         public const int WM_PLAY = WM_USER + 2;
